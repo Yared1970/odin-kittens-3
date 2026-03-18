@@ -1,0 +1,10 @@
+<h1><%= @kitten.name %></h1>
+
+<p><strong>Age:</strong> <%= @kitten.age %> years</p>
+
+<p><strong>Cuteness:</strong><%= @kitten.cuteness %></p>
+
+<p><strong>Softness:</strong> <%= @kitten.softness %></p>
+
+<%= link_to "Edit", edit_kitten_path(@kitten) %> |
+<%= link_to 'Back to All Kittens', kittens_path %> |<%= link_to "Delete", @kitten, data: {turbo_method: :delete, turbo_confirm: "Are you sure?"} %>

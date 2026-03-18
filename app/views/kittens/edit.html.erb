@@ -1,0 +1,9 @@
+<h1>Edit Kitten</h1>
+
+<%= render 'form', kitten: @kitten %>
+
+<p>
+<%= link_to 'Back to All Kittens', kittens_path %>
+<%= link_to "Delete", @kitten, data: {turbo_method: :delete, turbo_confirm: "Are you sure?"} %>
+</p>
+
